@@ -1,0 +1,511 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Data-Lah | Malaysia in Plain Numbers</title>
+    <meta
+      name="description"
+      content="Data-Lah turns Malaysian public data into simple everyday infographics."
+    />
+    <link
+      rel="icon"
+      href="assets/data-lah-mascot.jpeg"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Data-Lah home">
+        <img class="brand-logo" src="assets/data-lah-mascot.jpeg" alt="" />
+        <span>Data-Lah</span>
+      </a>
+      <nav class="nav-links" aria-label="Page sections">
+        <a href="#snapshot">Snapshot</a>
+        <a href="#numbers">Numbers</a>
+        <a href="#young-life">Young life</a>
+        <a href="#fun-malaysia">Fun Malaysia</a>
+        <a href="#daily-life">Daily life</a>
+        <a href="#states">States</a>
+        <button class="profile-button" id="profile-button" type="button">Profile</button>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Malaysia data, explained simply</p>
+          <h1>Data-Lah makes Malaysia's numbers easier to understand.</h1>
+          <p class="lead">
+            A friendly public dashboard that turns national statistics into
+            plain-language signals: prices, jobs, population, growth, income,
+            and what they mean in daily life.
+          </p>
+          <div class="hero-actions" aria-label="Main actions">
+            <a class="button primary" href="#snapshot">See the snapshot</a>
+            <a class="button secondary" href="#how-to-read">Learn the basics</a>
+          </div>
+        </div>
+        <div class="hero-visual brand-hero" aria-hidden="true">
+          <div class="hero-logo-card">
+            <img src="assets/data-lah-hero-malaysia-cats.png" alt="" />
+            <div class="hero-wordmark">
+              <span>DATA-</span><strong>LAH</strong>
+            </div>
+          </div>
+          <div class="hero-bubbles">
+            <span>Malaysia signals</span>
+            <span>Live numbers</span>
+            <span>Shareable cards</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="numbers" class="section numbers-section">
+        <div class="section-heading">
+          <p class="eyebrow">More signals</p>
+          <h2>Show me the actual numbers</h2>
+          <p>
+            A few headline cards are never enough. These smaller panels pull
+            the latest public numbers and show the period, current value, and a
+            plain-language reading.
+          </p>
+        </div>
+        <div class="number-grid" aria-live="polite">
+          <article class="number-card">
+            <span class="number-topic prices">Prices</span>
+            <h3>Headline inflation</h3>
+            <p class="number-value" id="inflation-value">--</p>
+            <p class="number-meta" id="inflation-meta">Loading...</p>
+            <p>Year-on-year price change for the overall CPI basket.</p>
+          </article>
+          <article class="number-card">
+            <span class="number-topic jobs">Jobs</span>
+            <h3>Employed people</h3>
+            <p class="number-value" id="employed-value">--</p>
+            <p class="number-meta" id="employed-meta">Loading...</p>
+            <p>People currently employed, shown in millions.</p>
+          </article>
+          <article class="number-card">
+            <span class="number-topic jobs">Jobs</span>
+            <h3>Participation rate</h3>
+            <p class="number-value" id="participation-value">--</p>
+            <p class="number-meta" id="participation-meta">Loading...</p>
+            <p>Share of working-age people in the labour force.</p>
+          </article>
+          <article class="number-card">
+            <span class="number-topic economy">Economy</span>
+            <h3>Real GDP value</h3>
+            <p class="number-value" id="gdp-abs-value">--</p>
+            <p class="number-meta" id="gdp-abs-meta">Loading...</p>
+            <p>Quarterly real GDP, simplified into RM billions.</p>
+          </article>
+          <article class="number-card">
+            <span class="number-topic trade">Trade</span>
+            <h3>Exports</h3>
+            <p class="number-value" id="exports-value">--</p>
+            <p class="number-meta" id="exports-meta">Loading...</p>
+            <p>Malaysia's latest monthly export value.</p>
+          </article>
+          <article class="number-card">
+            <span class="number-topic trade">Trade</span>
+            <h3>Trade balance</h3>
+            <p class="number-value" id="balance-value">--</p>
+            <p class="number-meta" id="balance-meta">Loading...</p>
+            <p>Exports minus imports. Positive means a trade surplus.</p>
+          </article>
+          <article class="number-card">
+            <span class="number-topic industry">Industry</span>
+            <h3>Industrial output</h3>
+            <p class="number-value" id="ipi-value">--</p>
+            <p class="number-meta" id="ipi-meta">Loading...</p>
+            <p>Industrial Production Index growth from a year earlier.</p>
+          </article>
+          <article class="number-card">
+            <span class="number-topic retail">Retail</span>
+            <h3>Wholesale & retail</h3>
+            <p class="number-value" id="retail-value">--</p>
+            <p class="number-meta" id="retail-meta">Loading...</p>
+            <p>Sales growth in wholesale and retail trade.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="young-life" class="section young-section">
+        <div class="section-heading">
+          <p class="eyebrow">Young life</p>
+          <h2>Numbers closer to everyday Malaysia</h2>
+          <p>
+            Work, transport, and fuel are the numbers people feel quickly.
+            These cards keep the reading simple, with fuller context when you
+            click.
+          </p>
+        </div>
+
+        <div class="number-grid young-grid" aria-live="polite">
+          <article class="number-card">
+            <span class="number-topic youth">Youth</span>
+            <h3>Young adults looking for work</h3>
+            <p class="number-value" id="youth-jobs-value">--</p>
+            <p class="number-meta" id="youth-jobs-meta">Loading...</p>
+            <p>Unemployment rate for young adults aged 15 to 30.</p>
+          </article>
+          <article class="number-card">
+            <span class="number-topic transport">Transport</span>
+            <h3>Monthly train rides</h3>
+            <p class="number-value" id="train-rides-value">--</p>
+            <p class="number-meta" id="train-rides-meta">Loading...</p>
+            <p>Total passenger rides across selected rail services.</p>
+          </article>
+          <article class="number-card">
+            <span class="number-topic fuel">Fuel</span>
+            <h3>RON95 pump price</h3>
+            <p class="number-value" id="fuel-price-value">--</p>
+            <p class="number-meta" id="fuel-price-meta">Loading...</p>
+            <p>Latest RON95 price per litre before station-level differences.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="fun-malaysia" class="section fun-section">
+        <div class="section-heading">
+          <p class="eyebrow">Fun Malaysia</p>
+          <h2>Small numbers with big cerita</h2>
+          <p>
+            Weird, useful, and very clickable signals: birthdays, daily train
+            rides, electric vehicles, and nearby shake alerts.
+          </p>
+        </div>
+
+        <div class="number-grid fun-grid" aria-live="polite">
+          <article class="number-card">
+            <span class="number-topic birthday">Birthday</span>
+            <h3>Babies born on one day</h3>
+            <p class="number-value" id="birthday-value">--</p>
+            <p class="number-meta" id="birthday-meta">Loading...</p>
+            <p>A quick look at how busy one birthday was across Malaysia.</p>
+          </article>
+          <article class="number-card">
+            <span class="number-topic transport">Transport</span>
+            <h3>Yesterday's KTMB rides</h3>
+            <p class="number-value" id="daily-train-value">--</p>
+            <p class="number-meta" id="daily-train-meta">Loading...</p>
+            <p>Daily passenger rides across ETS, Intercity, and Shuttle Tebrau.</p>
+          </article>
+          <article class="number-card">
+            <span class="number-topic ev">EV watch</span>
+            <h3>New electric vehicles</h3>
+            <p class="number-value" id="ev-value">--</p>
+            <p class="number-meta" id="ev-meta">Loading...</p>
+            <p>Electric registrations compared with all vehicle registrations.</p>
+          </article>
+          <article class="number-card">
+            <span class="number-topic quake">Shake watch</span>
+            <h3>Nearby earthquake alert</h3>
+            <p class="number-value" id="quake-value">--</p>
+            <p class="number-meta" id="quake-meta">Loading...</p>
+            <p>Recent regional earthquake notice with distance from Malaysia.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="snapshot" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">National snapshot</p>
+          <h2>Real data, made readable</h2>
+          <p>
+            Each card refreshes in the browser. The small date label shows the
+            latest period for that number.
+          </p>
+        </div>
+
+        <div class="metric-grid">
+          <article class="metric-card live-card">
+            <div class="card-topline">
+              <span class="pill live">Live number</span>
+              <span class="small" id="cpi-date">Loading...</span>
+            </div>
+            <h3>Prices</h3>
+            <p class="metric-value" id="cpi-value">--</p>
+            <p class="metric-label">Core CPI index</p>
+            <p class="plain-meaning">
+              CPI is a price thermometer. A higher index means the selected
+              basket is generally more expensive than before.
+            </p>
+          </article>
+
+          <article class="metric-card live-card">
+            <div class="card-topline">
+              <span class="pill economy">Live number</span>
+              <span class="small" id="gdp-date">Loading...</span>
+            </div>
+            <h3>Growth</h3>
+            <p class="metric-value" id="gdp-value">--</p>
+            <p class="metric-label">Real GDP growth, year-on-year</p>
+            <p class="plain-meaning">
+              GDP growth shows whether Malaysia is producing more goods and
+              services than the same quarter a year earlier.
+            </p>
+          </article>
+
+          <article class="metric-card live-card">
+            <div class="card-topline">
+              <span class="pill jobs">Live number</span>
+              <span class="small" id="jobs-date">Loading...</span>
+            </div>
+            <h3>Work</h3>
+            <p class="metric-value" id="jobs-value">--</p>
+            <p class="metric-label">Unemployment rate</p>
+            <p class="plain-meaning">
+              This is the share of the labour force that is actively looking for
+              work but not employed.
+            </p>
+          </article>
+
+          <article class="metric-card live-card">
+            <div class="card-topline">
+              <span class="pill people">Live number</span>
+              <span class="small" id="pop-date">Loading...</span>
+            </div>
+            <h3>Population</h3>
+            <p class="metric-value" id="pop-value">--</p>
+            <p class="metric-label">Malaysia population</p>
+            <p class="plain-meaning">
+              Population data helps plan schools, hospitals, transport, housing,
+              and local services.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="how-to-read" class="section split-section">
+        <div class="section-heading compact">
+          <p class="eyebrow">How to read it</p>
+          <h2>Statistics are signals, not exam questions</h2>
+          <p>
+            The goal is not to memorise formulas. Start with the everyday
+            question, then pick the statistic that answers it.
+          </p>
+        </div>
+        <div class="signal-list">
+          <article class="signal-item">
+            <span class="signal-icon">RM</span>
+            <div>
+              <h3>"Why do groceries feel expensive?"</h3>
+              <p>Look at CPI and food sub-indexes. They show price movement, not your personal receipt total.</p>
+            </div>
+          </article>
+          <article class="signal-item">
+            <span class="signal-icon">JOB</span>
+            <div>
+              <h3>"Are people finding work?"</h3>
+              <p>Look at unemployment, employment, and labour-force participation together.</p>
+            </div>
+          </article>
+          <article class="signal-item">
+            <span class="signal-icon">POP</span>
+            <div>
+              <h3>"Why is my town changing?"</h3>
+              <p>Look at population by age and state. Young, ageing, and growing areas need different services.</p>
+            </div>
+          </article>
+          <article class="signal-item">
+            <span class="signal-icon">GDP</span>
+            <div>
+              <h3>"Is the economy getting stronger?"</h3>
+              <p>GDP growth gives the big picture, while wages and jobs show how growth reaches households.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="daily-life" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">From data to daily life</p>
+          <h2>A simple household story</h2>
+          <p>
+            Read public data like a chain: prices affect spending, jobs affect
+            income, population affects demand, and GDP reflects production.
+          </p>
+        </div>
+
+        <aside class="income-panel" aria-live="polite">
+          <span class="pill live">Live number</span>
+          <div>
+            <p class="metric-value small-value" id="income-value">--</p>
+            <p class="metric-label">Median household income</p>
+            <p class="plain-meaning" id="income-date">Loading household income...</p>
+          </div>
+        </aside>
+
+        <div class="story-flow" aria-label="Household impact flow">
+          <article>
+            <span class="step">1</span>
+            <h3>Prices move</h3>
+            <p>Food, fuel, rent, and services shift the household budget.</p>
+          </article>
+          <article>
+            <span class="step">2</span>
+            <h3>Income responds</h3>
+            <p>Work, wages, and business income decide how much pressure people feel.</p>
+          </article>
+          <article>
+            <span class="step">3</span>
+            <h3>Demand changes</h3>
+            <p>Families adjust spending, saving, commuting, and local purchases.</p>
+          </article>
+          <article>
+            <span class="step">4</span>
+            <h3>Policy plans</h3>
+            <p>Good data helps target aid, schools, clinics, jobs, and transport.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="states" class="section state-section">
+        <div class="section-heading compact">
+          <p class="eyebrow">State view</p>
+          <h2>Malaysia is not one average</h2>
+          <p>
+            A national number is useful, but state and district views make the
+            data more human. These bars show the latest state
+            population view.
+          </p>
+        </div>
+        <div class="state-meta" id="state-meta">Loading state population...</div>
+        <div class="state-bars" id="state-bars" aria-label="Latest state population chart">
+        </div>
+        <div class="state-drilldown" id="state-drilldown" hidden>
+          <div class="drilldown-head">
+            <div>
+              <p class="eyebrow">District view</p>
+              <h3 id="state-detail-title">Choose a state</h3>
+              <p id="state-detail-meta">Click any state bar above to see districts and age groups.</p>
+            </div>
+          </div>
+          <div class="age-share-grid" id="state-age-groups" aria-label="Population percentage by age group">
+          </div>
+          <div class="district-bars" id="district-bars" aria-label="District population chart">
+          </div>
+        </div>
+      </section>
+
+      <section class="section glossary">
+        <div class="section-heading">
+          <p class="eyebrow">Mini glossary</p>
+          <h2>Data terms in plain English</h2>
+        </div>
+        <div class="glossary-grid">
+          <article>
+            <h3>CPI</h3>
+            <p>A price index for a typical basket of goods and services.</p>
+          </article>
+          <article>
+            <h3>Inflation</h3>
+            <p>The rate at which prices rise compared with an earlier period.</p>
+          </article>
+          <article>
+            <h3>Median</h3>
+            <p>The middle value. Half are above it, half are below it.</p>
+          </article>
+          <article>
+            <h3>Mean</h3>
+            <p>The average. Very high or low values can pull it up or down.</p>
+          </article>
+          <article>
+            <h3>Labour force</h3>
+            <p>People who are working or actively looking for work.</p>
+          </article>
+          <article>
+            <h3>GDP</h3>
+            <p>The value of goods and services produced in the economy.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer id="sources" class="footer">
+      <div>
+        <h2>Sources</h2>
+      </div>
+    </footer>
+
+    <div class="modal-backdrop" id="profile-modal" hidden>
+      <form class="profile-modal" id="profile-form">
+        <button class="modal-close" id="profile-close" type="button" aria-label="Close profile form">x</button>
+        <img src="assets/data-lah-mascot.jpeg" alt="" />
+        <p class="eyebrow">Share profile</p>
+        <h2>Register before sharing</h2>
+        <p class="modal-note">
+          Data-Lah saves this profile only in your browser. Sharing unlocks after
+          this quick registration.
+        </p>
+        <label>
+          Name
+          <input id="profile-name" name="name" type="text" autocomplete="name" required />
+        </label>
+        <label>
+          State
+          <select id="profile-state" name="state" required>
+            <option value="">Choose state</option>
+            <option>Johor</option>
+            <option>Kedah</option>
+            <option>Kelantan</option>
+            <option>Melaka</option>
+            <option>Negeri Sembilan</option>
+            <option>Pahang</option>
+            <option>Pulau Pinang</option>
+            <option>Perak</option>
+            <option>Perlis</option>
+            <option>Sabah</option>
+            <option>Sarawak</option>
+            <option>Selangor</option>
+            <option>Terengganu</option>
+            <option>W.P. Kuala Lumpur</option>
+            <option>W.P. Labuan</option>
+            <option>W.P. Putrajaya</option>
+          </select>
+        </label>
+        <label>
+          I am a
+          <select id="profile-role" name="role">
+            <option>Citizen</option>
+            <option>Student</option>
+            <option>Teacher</option>
+            <option>Journalist</option>
+            <option>Policy worker</option>
+            <option>Business owner</option>
+          </select>
+        </label>
+        <button class="button primary" type="submit">Save profile</button>
+      </form>
+    </div>
+
+    <div class="modal-backdrop" id="detail-modal" hidden>
+      <article class="detail-modal">
+        <button class="modal-close" id="detail-close" type="button" aria-label="Close data details">x</button>
+        <p class="eyebrow" id="detail-topic">Data details</p>
+        <h2 id="detail-title">Malaysia data</h2>
+        <div class="detail-main">
+          <strong id="detail-value">--</strong>
+          <span id="detail-period">Latest period</span>
+        </div>
+        <p id="detail-reading">Click any data card to inspect the number.</p>
+        <dl class="detail-list">
+          <div>
+            <dt>What this means</dt>
+            <dd id="detail-meaning">--</dd>
+          </div>
+        </dl>
+        <div class="detail-history" id="detail-history" hidden>
+          <h3>Recent records</h3>
+          <div id="detail-history-list"></div>
+        </div>
+      </article>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
